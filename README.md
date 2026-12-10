@@ -88,11 +88,11 @@ Six classifiers were trained on an 80% / 20% split (`random_state=42`) and compa
 | Model                          | Accuracy (test) |
 | ------------------------------ | :-------------: |
 | **Logistic Regression** ✅     |    **~0.82**    |
-| Random Forest (+ GridSearchCV) |        —        |
-| Decision Tree                  |        —        |
-| K-Nearest Neighbors            |        —        |
-| SVM                            |        —        |
-| XGBoost                        |        —        |
+| Random Forest                  |     **~0.80**   |
+| Decision Tree                  |     **~0.72**   |
+| K-Nearest Neighbors            |     **~0.78**   |
+| SVM                            |     **~0.81**   |
+| XGBoost                        |     **~0.78**   |
 
 <!-- Fill in the "—" cells with the accuracy values printed in your notebook. -->
 
