@@ -295,3 +295,15 @@ Contributions, issues and feature requests are welcome! Feel free to open an [is
 ## 👤 Author
 
 **Kartik Lokare**
+
+- 💼 LinkedIn: [linkedin.com/in/kartik-lokare](https://www.linkedin.com/in/kartik-lokare)
+- 🐙 GitHub: [@kartik-lokare](https://github.com/kartik-lokare)
+- 📧 Email: kartiklokare8@gmail.com
+
+---
+
+<div align="center">
+
+⭐ If you found this project useful, please consider giving it a star!
+
+</div>
