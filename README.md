@@ -31,7 +31,6 @@ It covers the **complete ML lifecycle**, not just model training:
 6. **Containerization** with Docker & Docker Compose
 7. **Cloud deployment** on Render as two independent services (frontend + backend)
 
-> ⏳ **Note:** The app is hosted on Render's free tier, so the first request after a period of inactivity can take ~30–60 seconds while the services wake up.
 
 ---
 
